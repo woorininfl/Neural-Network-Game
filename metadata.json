@@ -1,0 +1,5 @@
+{
+  "name": "Neural Network Game: Human Edition",
+  "description": "An interactive educational game where you act as the optimization algorithm for a single neuron, adjusting weights and bias to predict student success.",
+  "requestFramePermissions": []
+}
